@@ -53,7 +53,7 @@ diff-match-patch @ file:///tmp/build/80754af9/diff-match-patch_1594828741838/wor
 distlib==0.3.1
 distributed @ file:///opt/concourse/worker/volumes/live/89e12bf4-1040-4d48-5a0e-b692ff793f86/volume/distributed_1607714073518/work
 distro==1.5.0
-docutils==0.16
+docutils==0.23.1
 dominate==2.6.0
 dotnetcore2==2.1.18
 entrypoints==0.3
